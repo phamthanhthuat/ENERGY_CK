@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+database/energy_pos.db
+database/*.db-journal
+public/uploads/

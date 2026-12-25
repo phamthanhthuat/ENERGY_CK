@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENERGY SPORTS - Phần mềm Quản lý Bán hàng Dụng cụ Thể thao</title>
+  <link rel="stylesheet" href="/vendor/antd/reset.css">
+  <link rel="stylesheet" href="css/theme.css?v=20261213-antd-column1">
+  <link rel="stylesheet" href="css/print-k80.css?v=20261213-antd-plots">
+</head>
+<body>
+  <div id="root"></div>
+  <div id="print-area"></div>
+
+  <script src="/vendor/react/react.production.min.js"></script>
+  <script src="/vendor/react-dom/react-dom.production.min.js"></script>
+  <script src="/vendor/dayjs/dayjs.min.js"></script>
+  <script src="/vendor/dayjs/plugin/customParseFormat.js"></script>
+  <script src="/vendor/dayjs/plugin/advancedFormat.js"></script>
+  <script src="/vendor/dayjs/plugin/weekday.js"></script>
+  <script src="/vendor/dayjs/plugin/localeData.js"></script>
+  <script src="/vendor/dayjs/plugin/weekOfYear.js"></script>
+  <script src="/vendor/dayjs/plugin/weekYear.js"></script>
+  <script src="/vendor/dayjs/locale/vi.js"></script>
+  <script>
+    dayjs.extend(window.dayjs_plugin_customParseFormat);
+    dayjs.extend(window.dayjs_plugin_advancedFormat);
+    dayjs.extend(window.dayjs_plugin_weekday);
+    dayjs.extend(window.dayjs_plugin_localeData);
+    dayjs.extend(window.dayjs_plugin_weekOfYear);
+    dayjs.extend(window.dayjs_plugin_weekYear);
+    dayjs.locale('vi');
+  </script>
+  <script src="/vendor/antd/antd-with-locales.min.js"></script>
+  <script src="/vendor/lodash/lodash.min.js"></script>
+  <script src="/vendor/ant-design-plots/plots.min.js"></script>
+  <script src="js/app.bundle.js?v=20261213-antd-column1"></script>
+</body>
+</html>
